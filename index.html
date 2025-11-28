@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+  <title>หรรษธร เกษียร - Portfolio</title>
+  <meta name="description" content="Portfolio ของหรรษธร เกษียร (ต้าร์) นักศึกษาเทคโนโลยีสารสนเทศ มหาวิทยาลัยกรุงเทพ" />
+  <meta name="author" content="หรรษธร เกษียร" />
+  <meta name="keywords" content="portfolio, web developer, IT student, หรรษธร เกษียร, ต้าร์" />
+
+  <meta property="og:title" content="หรรษธร เกษียร - Portfolio" />
+  <meta property="og:description" content="Portfolio ของหรรษธร เกษียร (ต้าร์) นักศึกษาเทคโนโลยีสารสนเทศ มหาวิทยาลัยกรุงเทพ" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/profile-photo.jpg" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border-radius: 4px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+    }
+    
+    /* Firefox scrollbar */
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: #3b82f6 #f1f5f9;
+    }
+    
+    /* Line clamp utility */
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
